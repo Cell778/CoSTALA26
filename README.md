@@ -44,6 +44,7 @@ Clotho/
 Run the commands below from the repository root. Replace every `/path/to/...`
 value with a path on your machine.
 
+The Clotho dataset could be found: https://zenodo.org/records/3490684
 ### SRIR with pyroomacoustics
 
 This mode does not require TAU-SRIR DB:
