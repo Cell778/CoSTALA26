@@ -1,0 +1,23 @@
+# Model weights and training outputs
+ckpts/
+logs/
+
+# Local datasets and generated data
+datasets/
+*.flac
+*.wav
+*.mat
+
+# Python and editor artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+.vscode/
+
+# Local environments and secrets
+.env
+.venv/
+venv/
+env/

@@ -1,0 +1,28 @@
+# @package _global_
+
+defaults:
+  - override /data: default-spatial-all.yaml
+  - override /task: spatial_retrieval
+  - _self_
+
+datamodule:
+  _target_: data.datamodule.DataModule
+
+modelmodule:
+  _target_: model.model_module.sCLAPModelModule
+
+model:
+  batch_size: 64
+  n_events: 2
+  audio:
+    seld_method: EINV2
+    ckpt_path: # [seld_path, clap_path]
+      - ckpts/EINV2-HTSAT-0.514.ckpt
+      # - ckpts/mACCDOA-HTSAT-0.567.ckpt
+      - ckpts/CLAP/630k-audioset-fusion-best.pt
+  text:
+    ckpt_path: ckpts/CLAP/630k-audioset-fusion-best.pt
+  loss_weights: [1.0, 0.5, 0.0, 0.0, 0.0, 0.5, 0.05] # [doa, semantic, temporal, spatial, ts, local_align, consistency]
+
+trainer:
+  max_epochs: 15

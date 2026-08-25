@@ -1,0 +1,26 @@
+# Install PyTorch, torchvision, and torchaudio using the command recommended
+
+
+numpy
+scipy
+pandas
+librosa
+soundfile
+tqdm
+rich
+
+hydra-core
+lightning
+torchmetrics
+tensorboard
+torchvision
+torchaudio
+transformers
+
+# Caption-generation backends and TAU-SRIR MAT-file loading.
+accelerate
+modelscope
+mat73
+
+# Dynamic SRIR generation.
+pyroomacoustics
