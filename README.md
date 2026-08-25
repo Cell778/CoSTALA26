@@ -9,8 +9,6 @@ CoSTALA achieves explicit modeling of temporal dependencies, and successfully an
 ## 0. Installation
 
 Create a Python environment and install PyTorch for the target platform first.
-Use the official PyTorch selector for the appropriate CPU, CUDA, or Apple
-Silicon build, then install the remaining dependencies:
 
 ```bash
 python -m pip install -r requirements.txt
